@@ -1,6 +1,6 @@
 """工作区注册表。
 
-`~/.helperme/workspaces.json` 是工作区清单的唯一事实源：一条记录 = 一个沙箱边界
+`~/.redpanda/workspaces.json` 是工作区清单的唯一事实源：一条记录 = 一个沙箱边界
 （一个 task root，外加是否挂载宿主机文件系统）。会话通过 `workspace_id` 绑定到
 其中一条记录。
 """
@@ -13,8 +13,8 @@ import json
 from pathlib import Path
 import uuid
 
-from helperme.sandbox.local.provider import discover_host_roots
-from helperme.sandbox.workspace import (
+from redpanda.sandbox.local.provider import discover_host_roots
+from redpanda.sandbox.workspace import (
     EnvironmentInputError,
     RootBinding,
     WorkspaceScope,

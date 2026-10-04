@@ -2,7 +2,7 @@ from collections.abc import Awaitable, Callable
 
 from pydantic import BaseModel, Field
 
-from helperme.tools.spec import PydanticParameters, ToolSpec
+from redpanda.tools.spec import PydanticParameters, ToolSpec
 
 
 RESTORE_WORKSPACE = "restore_workspace"

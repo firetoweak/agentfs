@@ -159,8 +159,8 @@ class WorkspaceVersions:
         env.update({
             "LC_ALL": "C",
             "GIT_CONFIG_NOSYSTEM": "1", "GIT_CONFIG_GLOBAL": os.devnull,
-            "GIT_AUTHOR_NAME": "HelperMe", "GIT_AUTHOR_EMAIL": "helperme@local",
-            "GIT_COMMITTER_NAME": "HelperMe", "GIT_COMMITTER_EMAIL": "helperme@local",
+            "GIT_AUTHOR_NAME": "RED PANDA", "GIT_AUTHOR_EMAIL": "redpanda@local",
+            "GIT_COMMITTER_NAME": "RED PANDA", "GIT_COMMITTER_EMAIL": "redpanda@local",
         })
         command = ["git", "-c", "core.longpaths=true"]
         if index is not None:

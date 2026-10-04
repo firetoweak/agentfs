@@ -4,9 +4,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
-from helperme.sandbox.command import EnvironmentCommandExecutor
+from redpanda.sandbox.command import EnvironmentCommandExecutor
 
-from helperme.sandbox.workspace import (
+from redpanda.sandbox.workspace import (
     EnvironmentInputError,
     PermissionBinding,
     WorkspacePathResolver,

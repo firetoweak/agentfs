@@ -6,12 +6,12 @@ from typing import Any
 
 from pydantic import BaseModel, Field
 
-from helperme.sandbox.api import (
+from redpanda.sandbox.api import (
     EnvironmentBinding,
     environment_error,
 )
-from helperme.sandbox.workspace import EnvironmentInputError
-from helperme.tools.spec import PydanticParameters, ToolSpec
+from redpanda.sandbox.workspace import EnvironmentInputError
+from redpanda.tools.spec import PydanticParameters, ToolSpec
 
 
 GET_CHANGES_DESCRIPTION = """

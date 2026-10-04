@@ -1,4 +1,4 @@
-"""子进程环境的动态合成：PATH 取最新持久化值，叠加 HelperMe overlay。
+"""子进程环境的动态合成：PATH 取最新持久化值，叠加 RED PANDA overlay。
 
 Worker 是常驻进程，`os.environ` 是启动时的快照。安装器（winget 等）修改
 用户/系统 PATH 后，运行中的 Worker 看不到变化。因此 PATH 在每次 spawn 前
@@ -27,7 +27,7 @@ CHILD_ENV_OVERLAY: dict[str, str] = {
 def with_runtime_python_environment(
     child_env: dict[str, str],
 ) -> dict[str, str]:
-    """Make commands resolve Python from the environment running HelperMe."""
+    """Make commands resolve Python from the environment running RED PANDA."""
     if sys.prefix == sys.base_prefix:
         return child_env
 

@@ -4,9 +4,9 @@ from collections.abc import Mapping
 from dataclasses import asdict, dataclass
 import re
 
-from helperme.runtime import DomainFactCommitted
-from helperme.runtime.model import CommandPhase
-from helperme.sandbox.versions import WorkspaceRestoreFailed, WorkspaceVersions
+from redpanda.runtime import DomainFactCommitted
+from redpanda.runtime.model import CommandPhase
+from redpanda.sandbox.versions import WorkspaceRestoreFailed, WorkspaceVersions
 
 
 WORKSPACE_VERSION_FACT = "assistant.workspace_version"

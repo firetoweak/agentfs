@@ -3,14 +3,14 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-from helperme.sandbox.api import (
+from redpanda.sandbox.api import (
     EnvironmentBinding,
     EnvironmentSelection,
     ExecutionAttachment,
     UnknownEnvironment,
 )
-from helperme.sandbox.command import EnvironmentCommandExecutor
-from helperme.sandbox.workspace import (
+from redpanda.sandbox.command import EnvironmentCommandExecutor
+from redpanda.sandbox.workspace import (
     PermissionBinding,
     RootBinding,
     WorkspaceScope,
@@ -62,12 +62,12 @@ class LocalEnvironmentProvider:
 
 def create_local_environment_provider() -> LocalEnvironmentProvider:
     if os.name == "nt":
-        from helperme.sandbox.local.powershell import PowerShellCommandRunner
+        from redpanda.sandbox.local.powershell import PowerShellCommandRunner
 
         runner = PowerShellCommandRunner()
         shell_name = "powershell"
     else:
-        from helperme.sandbox.local.bash import BashCommandRunner
+        from redpanda.sandbox.local.bash import BashCommandRunner
 
         runner = BashCommandRunner()
         shell_name = "bash"
